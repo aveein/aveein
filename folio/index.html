@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folio</title>
+<style>
+  :root { --bg:#faf7f0; --fg:#2b2620; --muted:#6b6258; --line:#e4ddd0; --accent:#7a4e1d; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1c1a17; --fg:#ece6dc; --muted:#a59c90; --line:#3a352f; --accent:#d9a066; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 Georgia, "Times New Roman", serif; }
+  main { max-width:640px; margin:0 auto; padding:48px 16px 64px; }
+  h1 { font-size:2rem; margin:0 0 .25rem; } h2 { font-size:1.15rem; margin-top:2rem; }
+  p.lead { color:var(--muted); margin-top:0; } a { color:var(--accent); }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Folio</h1>
+  <p class="lead">A personal reading app that turns PDFs into ebooks you can read comfortably on a phone.</p>
+
+  <h2>What it does</h2>
+  <p>Folio converts a PDF into a reflowable EPUB — or keeps the printed page — and lets you read it with your own type size, theme, bookmarks, notes and read-aloud. EPUB files can be added directly, without conversion.</p>
+
+  <h2>Google Drive</h2>
+  <p>Folio's developer uses Google Drive only to upload new builds of the app to a folder in their own Drive. Access is limited to files the tool itself creates (the <code>drive.file</code> scope); it cannot see or change anything else in a Drive.</p>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
